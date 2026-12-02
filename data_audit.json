@@ -1,0 +1,24 @@
+{
+  "Davidson": {
+    "pool_size": 24783,
+    "exact_duplicates_in_sample": 0,
+    "normalized_near_duplicates_in_sample": 44,
+    "val_items_with_near_duplicate_in_train_total_over_folds": 64,
+    "near_duplicate_groups_with_conflicting_labels": 0,
+    "source_split_counts": {
+      "all": 5000
+    }
+  },
+  "HatEval": {
+    "pool_size": 11970,
+    "exact_duplicates_in_sample": 35,
+    "normalized_near_duplicates_in_sample": 54,
+    "val_items_with_near_duplicate_in_train_total_over_folds": 73,
+    "near_duplicate_groups_with_conflicting_labels": 20,
+    "source_split_counts": {
+      "train": 3798,
+      "test": 1202
+    },
+    "tweeteval_validation_split_not_used": 1000
+  }
+}
